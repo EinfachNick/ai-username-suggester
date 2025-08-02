@@ -1,0 +1,6 @@
+{
+  "name": "AI Username Suggester ALL",
+  "description": "Generate unique and available usernames based on your favorite themes or vibes. The app uses AI to create suggestions and checks their availability in real-time.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
